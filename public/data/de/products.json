@@ -1,6 +1,6 @@
 [
     {
-        "title": "CRM für Kampfsportschulen",
+        "title": "Sportanize für Kampfsportschulen",
         "coProducers": [
             {
                 "name": "Peter Hoffmann",
@@ -12,7 +12,8 @@
             "Übersicht über alle an einzelnen Trainings teilnehmenden Schüler durch deren Registrierung.",
             "Vereinbarung von Probetrainings mit automatisiertem E-Mail-Versand."
         ],
-        "imageLink": "..//assets/products/Yeoljeong.png",
+        "imageLink": "..//assets/products/Sportanize.png",
+        "linkToProduct": "https://sportanize.de",
         "showContactForDemo": true
     },
     {
