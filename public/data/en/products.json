@@ -1,6 +1,6 @@
 [
     {
-        "title": "CRM for fighting sport schools",
+        "title": "Sportanize",
         "coProducers": [
             {
                 "name": "Peter Hoffmann",
@@ -8,11 +8,28 @@
             }
         ],
         "description": [
-            "Manages all students with addresses, graduation status, and training progress.",
-            "Overview of all students participating in individual trainings through their registration.",
-            "Scheduling of trial trainings with automated email dispatching."
+            "Sportanize digitizes martial arts schools – and, in the future, all sports clubs. The app streamlines administration with integrated solutions for member management, billing, inventory, grading, and training scheduling – fully digital and user-friendly."
         ],
-        "imageLink": "..//assets/products/Yeoljeong.png",
+        "imageLink": "..//assets/products/Sportanize.png",
+        "linkToProduct": "https://sportanize.de",
+        "showContactForDemo": true
+    },
+    {
+        "title": "Teamify",
+        "coProducers": [
+            {
+                "name": "Peter Hoffmann",
+                "profileLink": "https://www.linkedin.com/in/peter-hoffmann-979666243/"
+            },
+            {
+                "name": "Friederike Kohl"
+            }
+        ],
+        "description": [
+            "Teamify is the first digital marketplace for teamwear, bringing together clubs, teams, members, sponsors, and retailers – making team outfitting radically simple: easy to use, fully customizable, and competitive conditions."
+        ],
+        "imageLink": "..//assets/products/Teamify.png",
+        "linkToProduct": "https://shop.teamify.de",
         "showContactForDemo": true
     },
     {

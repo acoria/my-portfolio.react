@@ -5,11 +5,31 @@ import { GooglePlay } from "../../features/googlePlay/GooglePlay";
 import { ProductButton } from "../../features/productButton/ProductButton";
 import { texts } from "../../hooks/useTranslation/texts";
 import { useTranslation } from "../../hooks/useTranslation/useTranslation";
+import { IProducer } from "../../shared/model/IProducer";
 import { IProductProps } from "./IProductProps";
 import styles from "./Product.module.scss";
 
 export const Product: React.FC<IProductProps> = (props) => {
   const { t } = useTranslation();
+
+  const getProductWrappedByLink = (child: React.ReactNode) => {
+    return (
+      <>
+        {props.product.linkToProduct !== undefined && (
+          <Link
+            className={styles.link}
+            to={props.product.linkToProduct}
+            openInNewTab
+          >
+            {child}
+          </Link>
+        )}
+      </>
+    );
+  };
+
+  const getCoProducer = (index: number, coProducer: IProducer) =>
+    `${index > 0 ? " &" : ""} ${coProducer.name}`;
 
   const coProducers = (
     <div className={styles.coProducers}>
@@ -22,10 +42,10 @@ export const Product: React.FC<IProductProps> = (props) => {
             openInNewTab
             key={index}
           >
-            {coProducer.name}
+            {getCoProducer(index, coProducer)}
           </Link>
         ) : (
-          <span key={index}>{coProducer.name}</span>
+          <span key={index}>{getCoProducer(index, coProducer)}</span>
         );
       })}
     </div>
@@ -49,15 +69,11 @@ export const Product: React.FC<IProductProps> = (props) => {
 
   return (
     <div className={styles.product}>
-      {props.product.linkToProduct ? (
-        <Link to={props.product.linkToProduct} openInNewTab>
-          {image}
-        </Link>
-      ) : (
-        image
-      )}
+      {getProductWrappedByLink(image)}
       <div className={styles.productInfo}>
-        <h2 className={styles.title}>{props.product.title}</h2>
+        {getProductWrappedByLink(
+          <h2 className={styles.title}>{props.product.title}</h2>
+        )}
         {props.product.coProducers && coProducers}
         {description}
         <div className={styles.buttons}>

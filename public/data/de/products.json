@@ -1,6 +1,6 @@
 [
     {
-        "title": "Sportanize für Kampfsportschulen",
+        "title": "Sportanize",
         "coProducers": [
             {
                 "name": "Peter Hoffmann",
@@ -8,12 +8,28 @@
             }
         ],
         "description": [
-            "Verwaltet alle Schüler mit Adressen, Graduierung und Trainingsfortschritt.",
-            "Übersicht über alle an einzelnen Trainings teilnehmenden Schüler durch deren Registrierung.",
-            "Vereinbarung von Probetrainings mit automatisiertem E-Mail-Versand."
+            "Sportanize digitalisiert Kampfsportschulen – und künftig alle Sportvereine. Unsere App reduziert Verwaltungsaufwand auf ein Minimum: Mitgliederverwaltung, Rechnungen, Inventar, Prüfungen und Trainingsplanung – alles digital und nutzerfreundlich."
         ],
         "imageLink": "..//assets/products/Sportanize.png",
         "linkToProduct": "https://sportanize.de",
+        "showContactForDemo": true
+    },
+    {
+        "title": "Teamify",
+        "coProducers": [
+            {
+                "name": "Peter Hoffmann",
+                "profileLink": "https://www.linkedin.com/in/peter-hoffmann-979666243/"
+            },
+            {
+                "name": "Friederike Kohl"
+            }
+        ],
+        "description": [
+            "Teamify ist der erste digitale Marktplatz für Teambekleidung, der Vereine, Teams, Mitglieder, Sponsoren und Händler zusammenbringt und das Thema Team-Ausstattung radikal vereinfacht – Easy in der Nutzung, individuell für Dein Team, mit starken Konditionen."
+        ],
+        "imageLink": "..//assets/products/Teamify.png",
+        "linkToProduct": "https://shop.teamify.de",
         "showContactForDemo": true
     },
     {
