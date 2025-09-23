@@ -11,5 +11,5 @@ export const AppRouter = createBrowserRouter([
   {path: "*", element: <ErrorPage />},
   // { path: AppRoutes.imprint.origin, element: <ImprintPage /> },
   // { path: AppRoutes.privacyPolicy.origin, element: <PrivacyPolicyPage /> },
-  { path: "/productsTest/*", element: <ProductsPage /> },
+  // { path: "/productsTest/*", element: <ProductsPage /> },
 ]);
