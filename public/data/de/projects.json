@@ -1,5 +1,276 @@
 [
     {
+        "id": "50",
+        "title": "Entwicklung der Online-Plattform Sportanize",
+        "challenge": "All-in-One-App für Taekwondo-Schulen: Schülerverwaltung, Training, Rechnungen & mehr - alles digital, alles in einer App",
+        "customer": {
+            "logoUrl": "./assets/projects/sportanize/sportanize_logo.svg",
+            "name": "Sportanize",
+            "branch": "Hersteller von Administrationssoftware"
+        },
+        "goal": "Weniger Zeit im Büro. Mehr Zeit auf der Matte.",
+        "images": [
+            {
+                "imageUrl": "./assets/projects/sportanize/01_landing_page.png",
+                "altText": "Landing page Screenshot"
+            },
+            {
+                "imageUrl": "./assets/projects/sportanize/02_screenshots_mobile.png",
+                "altText": "Laptop und mobile Ansicht der Startseite"
+            }
+        ],
+        "link": "https://sportanize.de",
+        "myTasks": [
+            {
+                "taskType": "PROJECT",
+                "subTasks": [
+                    "COMMUNICATION_AND_COORDINATION"
+                ]
+            },
+            {
+                "taskType": "DEVELOPMENT",
+                "subTasks": [
+                    "FULLSTACK_DEVELOPMENT"
+                ]
+            },
+            {
+                "taskType": "USABILITY",
+                "subTasks": [
+                    "UI_DESIGN",
+                    "UX_DESIGN"
+                ]
+            },
+            {
+                "taskType": "ORGANIZATION",
+                "subTasks": [
+                    "PRODUCT_BACKLOG"
+                ]
+            }
+        ],
+        "requirements": [
+            "Erstellung der Landing page & Corporate Identity inkl. Logo",
+            "Entwicklung der Plattform (Frontend & Backend)"
+        ],
+        "techStack": [
+            {
+                "type": "CLEAN_CODE_DEV",
+                "technologies": [
+                    "DESIGN_PATTERNS",
+                    "OOD",
+                    "SOFTWARE_ARCHITECTURE"
+                ]
+            },
+            {
+                "type": "DEV_OPS",
+                "technologies": [
+                    "DOCKER"
+                ]
+            },
+            {
+                "type": "COMMUNICATION_FRAMEWORKS",
+                "technologies": [
+                    "REST"
+                ]
+            },
+            {
+                "type": "DATABASES",
+                "technologies": [
+                    "POSTGRES"
+                ]
+            },
+            {
+                "type": "FRAMEWORKS_CONCEPTS",
+                "technologies": [
+                    "EXPRESS",
+                    "NODEJS",
+                    "NEXTJS",
+                    "SEQUELIZE"
+                ]
+            },
+            {
+                "type": "OTHERS",
+                "technologies": [
+                    "CODE_REVIEWS",
+                    "TEAMWORK"
+                ]
+            },
+            {
+                "type": "PROGRAMMING_LANGUAGES",
+                "technologies": [
+                    "CSS",
+                    "HTML",
+                    "JAVASCRIPT",
+                    "SCSS",
+                    "TYPESCRIPT",
+                    "XML"
+                ]
+            },
+            {
+                "type": "PROJECT_MANAGEMENT",
+                "technologies": [
+                    "REQ_ENGINEERING"
+                ]
+            },
+            {
+                "type": "TOOLS",
+                "technologies": [
+                    "FIGMA",
+                    "GIT",
+                    "GITHUB",
+                    "HEIDI_SQL",
+                    "VS_CODE"
+                ]
+            },
+            {
+                "type": "UI_UX_DESIGN",
+                "technologies": [
+                    "UI_UX_DESIGN",
+                    "USABILITY_TESTING"
+                ]
+            }
+        ],
+        "start": "2025-07-01T01:00:00.031Z",
+        "end": "2025-10-30T23:00:00.031Z",
+        "archived": false
+    },
+    {
+        "id": "40",
+        "title": "Entwicklung des Online-Sportshops Teamify",
+        "challenge": "Individuelle Entwicklung eines Online-Shops für bedruckbare Sportbekleidung inkl. Adminbereich",
+        "customer": {
+            "logoUrl": "./assets/projects/teamify/teamify_logo.svg",
+            "name": "Teamify GmbH",
+            "branch": "Sportversandhandel"
+        },
+        "goal": "Von der Zettelwirtschaft zur Plattformlösung – Teamshops, die Zeit sparen und Vereine entlasten",
+        "images": [
+            {
+                "imageUrl": "./assets/projects/teamify/01_laptop_and_mobile.png",
+                "altText": "Laptop und mobile Ansicht der Startseite"
+            },
+            {
+                "imageUrl": "./assets/projects/teamify/02_screenshots_mobile.png",
+                "altText": "Screenshots der mobilen Anwendung"
+            }
+        ],
+        "link": "https://shop.teamify.de",
+        "myTasks": [
+            {
+                "taskType": "PROJECT",
+                "subTasks": [
+                    "COMMUNICATION_AND_COORDINATION"
+                ]
+            },
+            {
+                "taskType": "DEVELOPMENT",
+                "subTasks": [
+                    "FULLSTACK_DEVELOPMENT"
+                ]
+            },
+            {
+                "taskType": "USABILITY",
+                "subTasks": [
+                    "UI_DESIGN",
+                    "UX_DESIGN"
+                ]
+            },
+            {
+                "taskType": "ORGANIZATION",
+                "subTasks": [
+                    "PRODUCT_BACKLOG"
+                ]
+            }
+        ],
+        "requirements": [
+            "Vermittlung zw. Business und Tech zur Konkretisierung von Anforderungen, Ideen und Wünschen in FeatureSpezifikationen in enger Abstimmung mit dem Kunden",
+            "Implementierung des Online-Shops & der Admin-Oberfläche (Frontend & Backend)",
+            "Einrichten der Zahlungsabwicklung und Händlerkontentransfer über Stripe",
+            "Export der Bestellungen als CSV & E-Mail-Versand an Händler",
+            "Unterstützung beim Aufbau der Corporate Identity"
+        ],
+        "techStack": [
+            {
+                "type": "CLEAN_CODE_DEV",
+                "technologies": [
+                    "DESIGN_PATTERNS",
+                    "OOD",
+                    "SOFTWARE_ARCHITECTURE"
+                ]
+            },
+            {
+                "type": "DEV_OPS",
+                "technologies": [
+                    "DOCKER"
+                ]
+            },
+            {
+                "type": "COMMUNICATION_FRAMEWORKS",
+                "technologies": [
+                    "REST"
+                ]
+            },
+            {
+                "type": "DATABASES",
+                "technologies": [
+                    "POSTGRES"
+                ]
+            },
+            {
+                "type": "FRAMEWORKS_CONCEPTS",
+                "technologies": [
+                    "EXPRESS",
+                    "NODEJS",
+                    "NEXTJS",
+                    "SEQUELIZE"
+                ]
+            },
+            {
+                "type": "OTHERS",
+                "technologies": [
+                    "CODE_REVIEWS",
+                    "TEAMWORK"
+                ]
+            },
+            {
+                "type": "PROGRAMMING_LANGUAGES",
+                "technologies": [
+                    "CSS",
+                    "HTML",
+                    "JAVASCRIPT",
+                    "SCSS",
+                    "TYPESCRIPT",
+                    "XML"
+                ]
+            },
+            {
+                "type": "PROJECT_MANAGEMENT",
+                "technologies": [
+                    "REQ_ENGINEERING"
+                ]
+            },
+            {
+                "type": "TOOLS",
+                "technologies": [
+                    "FIGMA",
+                    "GIT",
+                    "GITHUB",
+                    "HEIDI_SQL",
+                    "VS_CODE"
+                ]
+            },
+            {
+                "type": "UI_UX_DESIGN",
+                "technologies": [
+                    "UI_UX_DESIGN",
+                    "USABILITY_TESTING"
+                ]
+            }
+        ],
+        "start": "2025-04-01T01:00:00.031Z",
+        "end": "2025-06-29T23:00:00.031Z",
+        "archived": false
+    },
+    {
         "id": "30",
         "title": "CRM-Anwendung für eine Taekwon-Do Schule",
         "challenge": "Eine Multi-User-Anwendung, um Informationen zu verwalten und zu teilen: Wer nimmt heute am Training teil? Wann habe ich meine Prüfung zum roten Gürtel bestanden? Alle Informationen müssen sicher gespeichert und den Nutzern responsive zur Verfügung gestellt werden, damit diese über ihr Smartphone darauf zugreifen können.",
@@ -353,7 +624,7 @@
                 "altText": "Farbpaletten"
             }
         ],
-        "link": "https://www.color-palette-generator.verena-tewes.de",
+        "link": "https://color-palette-generator.verena-tewes.de",
         "requirements": [
             "Entwurf eines Generators, der für Entwickler ohne Design-Erfahrung einfach zu verwenden ist",
             "Einfaches Hinzufügen von Farbvariationen durch das Übernehmen der vorherigen Farbe für die nächste Farbe",

@@ -1,5 +1,274 @@
 [
     {
+        "id": "50",
+        "title": "Development of online plattform Sportanize",
+        "challenge": "All-in-one app for Taekwondo schools: student management, training, invoicing & more – fully digital, all in one place.",
+        "customer": {
+            "logoUrl": "./assets/projects/sportanize/sportanize_logo.svg",
+            "name": "Sportanize",
+            "branch": "Manufacturer of administration software"
+        },
+        "goal": "Less time in the office. More time on the mat.",
+        "images": [
+            {
+                "imageUrl": "./assets/projects/sportanize/01_landing_page.png",
+                "altText": "Landing page screenshot"
+            },
+            {
+                "imageUrl": "./assets/projects/sportanize/02_screenshots_mobile.png",
+                "altText": "Laptop and mobile view of the main page"
+            }
+        ],
+        "myTasks": [
+            {
+                "taskType": "PROJECT",
+                "subTasks": [
+                    "COMMUNICATION_AND_COORDINATION"
+                ]
+            },
+            {
+                "taskType": "DEVELOPMENT",
+                "subTasks": [
+                    "FULLSTACK_DEVELOPMENT"
+                ]
+            },
+            {
+                "taskType": "USABILITY",
+                "subTasks": [
+                    "UI_DESIGN",
+                    "UX_DESIGN"
+                ]
+            },
+            {
+                "taskType": "ORGANIZATION",
+                "subTasks": [
+                    "PRODUCT_BACKLOG"
+                ]
+            }
+        ],
+        "requirements": [
+            "Creation of the landing page and corporate identity incl. logo",
+            "Platform development (frontend & backend)"
+        ],
+        "techStack": [
+            {
+                "type": "CLEAN_CODE_DEV",
+                "technologies": [
+                    "DESIGN_PATTERNS",
+                    "OOD",
+                    "SOFTWARE_ARCHITECTURE"
+                ]
+            },
+            {
+                "type": "DEV_OPS",
+                "technologies": [
+                    "DOCKER"
+                ]
+            },
+            {
+                "type": "COMMUNICATION_FRAMEWORKS",
+                "technologies": [
+                    "REST"
+                ]
+            },
+            {
+                "type": "DATABASES",
+                "technologies": [
+                    "POSTGRES"
+                ]
+            },
+            {
+                "type": "FRAMEWORKS_CONCEPTS",
+                "technologies": [
+                    "EXPRESS",
+                    "NODEJS",
+                    "NEXTJS",
+                    "SEQUELIZE"
+                ]
+            },
+            {
+                "type": "OTHERS",
+                "technologies": [
+                    "CODE_REVIEWS",
+                    "TEAMWORK"
+                ]
+            },
+            {
+                "type": "PROGRAMMING_LANGUAGES",
+                "technologies": [
+                    "CSS",
+                    "HTML",
+                    "JAVASCRIPT",
+                    "SCSS",
+                    "TYPESCRIPT",
+                    "XML"
+                ]
+            },
+            {
+                "type": "PROJECT_MANAGEMENT",
+                "technologies": [
+                    "REQ_ENGINEERING"
+                ]
+            },
+            {
+                "type": "TOOLS",
+                "technologies": [
+                    "FIGMA",
+                    "GIT",
+                    "GITHUB",
+                    "HEIDI_SQL",
+                    "VS_CODE"
+                ]
+            },
+            {
+                "type": "UI_UX_DESIGN",
+                "technologies": [
+                    "UI_UX_DESIGN",
+                    "USABILITY_TESTING"
+                ]
+            }
+        ],
+        "start": "2025-07-01T01:00:00.031Z",
+        "end": "2025-10-30T23:00:00.031Z",
+        "archived": false
+    },
+    {
+        "id": "40",
+        "title": "Development of online sports shop Teamify",
+        "challenge": "Individual development of an online shop for sports clothes with textile printing",
+        "customer": {
+            "logoUrl": "./assets/projects/teamify/teamify_logo.svg",
+            "name": "Teamify GmbH",
+            "branch": "Sports e-commerce"
+        },
+        "goal": "From Paper Chaos to Digital Platform – Teamshops that save time and simplify team management",
+        "images": [
+            {
+                "imageUrl": "./assets/projects/teamify/01_laptop_and_mobile.png",
+                "altText": "Laptop and mobile view of main page"
+            },
+            {
+                "imageUrl": "./assets/projects/teamify/02_screenshots_mobile.png",
+                "altText": "Screenshots of the mobile application"
+            }
+        ],
+        "myTasks": [
+            {
+                "taskType": "PROJECT",
+                "subTasks": [
+                    "COMMUNICATION_AND_COORDINATION"
+                ]
+            },
+            {
+                "taskType": "DEVELOPMENT",
+                "subTasks": [
+                    "FULLSTACK_DEVELOPMENT"
+                ]
+            },
+            {
+                "taskType": "USABILITY",
+                "subTasks": [
+                    "UI_DESIGN",
+                    "UX_DESIGN"
+                ]
+            },
+            {
+                "taskType": "ORGANIZATION",
+                "subTasks": [
+                    "PRODUCT_BACKLOG"
+                ]
+            }
+        ],
+        "requirements": [
+            "Acting as an interface between business and tech to refine and translate requirements, ideas, and requests into detailed feature specifications",
+            "Implementation of the online shop and admin interface (frontend & backend)",
+            "Setup of payment processing and merchant account transfers via Stripe",
+            "Export of order data as CSV and automated email dispatch to merchants",
+            "Supporting the development of the corporate identity"
+        ],
+        "techStack": [
+            {
+                "type": "CLEAN_CODE_DEV",
+                "technologies": [
+                    "DESIGN_PATTERNS",
+                    "OOD",
+                    "SOFTWARE_ARCHITECTURE"
+                ]
+            },
+            {
+                "type": "DEV_OPS",
+                "technologies": [
+                    "DOCKER"
+                ]
+            },
+            {
+                "type": "COMMUNICATION_FRAMEWORKS",
+                "technologies": [
+                    "REST"
+                ]
+            },
+            {
+                "type": "DATABASES",
+                "technologies": [
+                    "POSTGRES"
+                ]
+            },
+            {
+                "type": "FRAMEWORKS_CONCEPTS",
+                "technologies": [
+                    "EXPRESS",
+                    "NODEJS",
+                    "NEXTJS",
+                    "SEQUELIZE"
+                ]
+            },
+            {
+                "type": "OTHERS",
+                "technologies": [
+                    "CODE_REVIEWS",
+                    "TEAMWORK"
+                ]
+            },
+            {
+                "type": "PROGRAMMING_LANGUAGES",
+                "technologies": [
+                    "CSS",
+                    "HTML",
+                    "JAVASCRIPT",
+                    "SCSS",
+                    "TYPESCRIPT",
+                    "XML"
+                ]
+            },
+            {
+                "type": "PROJECT_MANAGEMENT",
+                "technologies": [
+                    "REQ_ENGINEERING"
+                ]
+            },
+            {
+                "type": "TOOLS",
+                "technologies": [
+                    "FIGMA",
+                    "GIT",
+                    "GITHUB",
+                    "HEIDI_SQL",
+                    "VS_CODE"
+                ]
+            },
+            {
+                "type": "UI_UX_DESIGN",
+                "technologies": [
+                    "UI_UX_DESIGN",
+                    "USABILITY_TESTING"
+                ]
+            }
+        ],
+        "start": "2025-04-01T01:00:00.031Z",
+        "end": "2025-06-29T23:00:00.031Z",
+        "archived": false
+    },
+    {
         "id": "30",
         "title": "CRM app for a Taekwon-Do school",
         "challenge": "A multi-user application for information keeping & sharing: Who is joining the training today? When did I get my grading to red belt? All information needs to be kept securely and must be available as responsive design so users can access it via mobile phone.",
