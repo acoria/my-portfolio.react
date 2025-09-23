@@ -18,7 +18,6 @@
     overflow-x: scroll;
     scroll-snap-type: x mandatory;
 }
-
 .carouselItemsContainer::-webkit-scrollbar {
     display: none;
 }
@@ -45,7 +44,6 @@
     width: 0.5rem;
     height: 0.5rem;
     background-color: colors.$color-carousel-nav-button-background;
-    outline: 1px solid colors.$color-primary-lighter;
     outline: 1px solid colors.$color-carousel-nav-button-outline;
     border: none;
     border-radius: 50%;

@@ -27,6 +27,9 @@ export const Testimonial: React.FC<ITestimonialProps> = (props) => {
 
   return (
     <>
+      {!props.testimonial.link && (
+        <div className={styles.testimonial}>{quote}</div>
+      )}
       {props.testimonial.link && (
         <Link
           to={props.testimonial.link}
@@ -35,9 +38,6 @@ export const Testimonial: React.FC<ITestimonialProps> = (props) => {
         >
           {quote}
         </Link>
-      )}
-      {!props.testimonial.link && (
-        <div className={styles.testimonial}>{quote}</div>
       )}
     </>
   );
