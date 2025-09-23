@@ -266,6 +266,16 @@
                 ]
             }
         ],
+        "testimonial": {
+            "quotes": [
+                "Wir haben mit Verena gemeinsam unseren Online-Shop für individuell bedruckbare Sportbekleidung aufgebaut – von der ersten Idee bis zum Go-Live. Besonders wertvoll war für uns, dass sie nicht nur die technische Umsetzung übernommen hat, sondern unsere Anforderungen und Ideen sofort verstanden und in passende digitale Lösungen übersetzt hat. Darüber hinaus hat Verena auch immer wieder einen tollen Blick „über den Tellerrand“ geworfen und wertvolle Beiträge zur Weiterentwicklung unserer Business Cases geleistet.",
+                "Die Zusammenarbeit war durchweg professionell, lösungsorientiert und menschlich sehr angenehm. Auch komplexe technische Themen konnte sie verständlich erklären und hat uns im Prozess hervorragend begleitet – von der Konzeption über das Design bis hin zur Zahlungsabwicklung und Live-Schaltung, in-time & in-budget.",
+                "Wir würden jederzeit wieder mit ihr arbeiten und empfehlen sie sehr gerne weiter."
+            ],
+            "author": "Friederike Kohl",
+            "jobTitle": "CEO",
+            "company": "Teamify GmbH"
+        },
         "start": "2025-04-01T01:00:00.031Z",
         "end": "2025-06-29T23:00:00.031Z",
         "archived": false

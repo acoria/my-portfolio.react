@@ -1,5 +1,5 @@
 export interface ITestimonial {
-  quote: string;
+  quotes: string[];
   author?: string;
   jobTitle?: string;
   company?: string;

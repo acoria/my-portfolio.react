@@ -9,6 +9,7 @@
 
     @include mixins.large-screen {
         padding: 2.3rem 2rem 1.8rem 2rem;
+        width: 21rem;
     }
 }
 
@@ -18,10 +19,6 @@
 
 .testimonialText {
     height: 100%;
-
-    @include mixins.large-screen {
-        width: 17rem;
-    }
 }
 
 .quoteFrom {

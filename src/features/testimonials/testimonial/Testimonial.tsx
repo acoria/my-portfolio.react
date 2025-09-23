@@ -19,7 +19,13 @@ export const Testimonial: React.FC<ITestimonialProps> = (props) => {
 
   const quote = (
     <Quote
-      text={props.testimonial.quote}
+      text={
+        <>
+          {props.testimonial.quotes.map((quote) => (
+            <div>{quote}</div>
+          ))}
+        </>
+      }
       author={quoteFrom()}
       className={styles.testimonialText}
     />
@@ -28,13 +34,13 @@ export const Testimonial: React.FC<ITestimonialProps> = (props) => {
   return (
     <>
       {!props.testimonial.link && (
-        <div className={styles.testimonial}>{quote}</div>
+        <div className={style(styles.testimonial, props.className)}>{quote}</div>
       )}
       {props.testimonial.link && (
         <Link
           to={props.testimonial.link}
           openInNewTab
-          className={style(styles.testimonial, styles.link)}
+          className={style(styles.testimonial, styles.link, props.className)}
         >
           {quote}
         </Link>

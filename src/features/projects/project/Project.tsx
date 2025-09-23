@@ -9,6 +9,7 @@ import { ReactComponent as OpenInNew } from "../../../assets/icons/open_in_new.s
 import { AppConfig } from "../../../AppConfig";
 import { useScreenSize } from "../../../hooks/useScreenSize";
 import { Link } from "../../../components/link/Link";
+import { Testimonial } from "../../testimonials/testimonial/Testimonial";
 
 export const Project: React.FC<IProjectProps> = (props) => {
   const renderMonth = useRenderMonth();
@@ -64,6 +65,9 @@ export const Project: React.FC<IProjectProps> = (props) => {
         project={props.project}
         className={styles.projectDetails}
       />
+      {props.project.testimonial !== undefined && (
+        <Testimonial className={styles.testimonial} testimonial={props.project.testimonial} />
+      )}
     </div>
   );
 };

@@ -264,6 +264,17 @@
                 ]
             }
         ],
+        "testimonial": {
+            "quotes": [
+                "We built our online shop for custom-printed sportswear together with Verena – from the very first idea all the way to the go-live. What was especially valuable for us was that she not only took care of the technical implementation, but also immediately understood our requirements and ideas and translated them into fitting digital solutions.",
+                "Beyond that, Verena repeatedly brought in a refreshing ‘outside-the-box’ perspective and made valuable contributions to the further development of our business cases.",
+                "The collaboration was consistently professional, solution-oriented, and very pleasant on a personal level. She was able to explain even complex technical topics in an understandable way and guided us excellently throughout the entire process – from conception and design to payment integration and launch, all delivered on time and on budget.",
+                "We would be happy to work with her again anytime and can recommend her without reservation."
+            ],
+            "author": "Friederike Kohl",
+            "jobTitle": "CEO",
+            "company": "Teamify GmbH"
+        },
         "start": "2025-04-01T01:00:00.031Z",
         "end": "2025-06-29T23:00:00.031Z",
         "archived": false
