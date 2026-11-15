@@ -1,15 +1,20 @@
 import { createBrowserRouter } from "react-router-dom";
+import { ErrorPage } from "../pages/ErrorPage";
 import { ImprintPage } from "../pages/ImprintPage";
 import { Page } from "../pages/Page";
 import { PrivacyPolicyPage } from "../pages/PrivacyPolicyPage";
-import { AppRoutes } from "./AppRoutes";
+import { PrivacyPolicyPageLetterToNumber } from "../pages/PrivacyPolicyPageLetterToNumber";
+import { PrivacyPolicyPagePizzaDoughCalculator } from "../pages/PrivacyPolicyPagePizzaDoughCalculator";
 import { ProductsPage } from "../products/ProductsPage";
-import { ErrorPage } from "../pages/ErrorPage";
+import { AppRoutes } from "./AppRoutes";
 
 export const AppRouter = createBrowserRouter([
   { path: AppRoutes.home.origin, element: <Page /> },
-  {path: "*", element: <ErrorPage />},
   { path: AppRoutes.imprint.origin, element: <ImprintPage /> },
   { path: AppRoutes.privacyPolicy.origin, element: <PrivacyPolicyPage /> },
-  { path: "/products/*", element: <ProductsPage /> },
+  { path: AppRoutes.privacyPolicyPizzaDoughCalculator.origin, element: <PrivacyPolicyPagePizzaDoughCalculator /> },
+  { path: AppRoutes.privacyPolicyLetterToNumber.origin, element: <PrivacyPolicyPageLetterToNumber /> },
+  { path: AppRoutes.products.origin, element: <ProductsPage /> },
+  // { path: "/products/*", element: <ProductsPage /> },
+  {path: "*", element: <ErrorPage />},
 ]);
