@@ -1,13 +1,12 @@
 import { AppConfig } from "../../AppConfig";
+import { Link } from "../../components/link/Link";
 import { Quote } from "../../components/quote/Quote";
 import { useScreenSize } from "../../hooks/useScreenSize";
 import { texts } from "../../hooks/useTranslation/texts";
 import { useTranslation } from "../../hooks/useTranslation/useTranslation";
+import { AppRoutes } from "../../routes/AppRoutes";
 import { SocialMedia } from "../socialMedia/SocialMedia";
 import styles from "./Banner.module.scss";
-import { AppRoutes } from "../../routes/AppRoutes";
-import { Link } from "../../components/link/Link";
-import { LanguageConfig } from "../../i18n/LanguageConfig";
 
 export const Banner: React.FC = () => {
   const { t } = useTranslation();
@@ -18,10 +17,7 @@ export const Banner: React.FC = () => {
       <Link to={`mailto:${AppConfig.MY_EMAIL}`} className={styles.contactMe}>
         {t(texts.banner.contactMe)}
       </Link>
-      <Link
-        to={`/${LanguageConfig.language}${AppRoutes.products.toPath()}`}
-        className={styles.products}
-      >
+      <Link to={`${AppRoutes.products.toPath()}`} className={styles.products}>
         {t(texts.banner.products)}
       </Link>
     </div>
