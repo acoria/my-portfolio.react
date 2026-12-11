@@ -69,10 +69,10 @@ export const Product: React.FC<IProductProps> = (props) => {
 
   return (
     <div className={styles.product}>
-      {getProductWrappedByLink(image)}
+      {props.product.linkToProduct ? getProductWrappedByLink(image) : image}
       <div className={styles.productInfo}>
         {getProductWrappedByLink(
-          <h2 className={styles.title}>{props.product.title}</h2>
+          <h2 className={styles.title}>{props.product.title}</h2>,
         )}
         {props.product.coProducers && coProducers}
         {description}
