@@ -1,0 +1,9 @@
+{
+    "targets": {
+        "prod": {
+            "hostName": "verena",
+            "envFile": ".env.production",
+            "imagePrefix": "prod-website-frontend"
+        }
+    }
+}
